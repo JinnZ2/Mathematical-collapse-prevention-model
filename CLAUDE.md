@@ -17,7 +17,7 @@ Mathematical Collapse-Prevention Model (MCPM) — a framework that measures syst
 
 ```
 ├── README.md                          # Main project documentation and formula reference
-├── LICENSE                            # MIT License
+├── LICENSE                            # CC0 1.0 Universal
 ├── docs/
 │   ├── TRUTH_TELLING.md              # Measurement vs Control philosophy
 │   └── FALSIFICATION_LOG.md          # Claims that broke, the runs that broke them, what is still untested

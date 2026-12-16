@@ -11,7 +11,7 @@
 
 **Truth-Telling Through Systemic Coherence Measurement**
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://opensource.org/licenses/MIT)
+[![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
 [![Python 3.8+](https://img.shields.io/badge/python-3.8+-blue.svg)](https://www.python.org/downloads/)
 
 ## What This Does
@@ -417,7 +417,7 @@ Adding a measurement means stating its assumptions in its own output.
 
 ## License
 
-MIT — see [LICENSE](LICENSE).
+CC0 1.0 Universal — see [LICENSE](LICENSE).
 
 Note that MIT permits proprietary use. If preventing proprietary capture
 matters more than permissive reuse, that is a licensing decision to
