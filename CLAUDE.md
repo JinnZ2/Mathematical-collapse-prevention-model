@@ -115,7 +115,7 @@ Probes that run the framework against its own claims — the mechanism for movin
 
 ## Language & Dependencies
 
-- **Python 3.8+** (CI runs 3.9 / 3.11 / 3.12)
+- **Python 3.10+** (CI runs 3.10 / 3.11 / 3.12 / 3.x)
 - **numpy** — matrix operations and coupling functions
 - **Standard library** — `dataclasses`, `enum`, `typing`, `random`, `unittest`
 
@@ -202,7 +202,7 @@ the whole framework rests on.
 - No conventional commit prefixes (no `feat:`, `fix:`, etc.)
 
 ### Tests & CI
-Stdlib `unittest` suites live in `tests/` — one file per module. They are *falsifiable*: each test pins a claim the framework makes (e.g. `zero diversity ⇒ BLACK signal`, `tribal empathy ⇒ negative M(S)`, `trust chamber growth follows the phi ratio`). GitHub Actions runs them on Python 3.9/3.11/3.12 via `.github/workflows/ci.yml`. No linter is configured yet. `tests/test_legacy_imports.py` is the exception to one-file-per-module: it pins that everything under `legacy/` stays importable from the repository root, closing the blind spot that let a flat import sit broken there for three months.
+Stdlib `unittest` suites live in `tests/` — one file per module. They are *falsifiable*: each test pins a claim the framework makes (e.g. `zero diversity ⇒ BLACK signal`, `tribal empathy ⇒ negative M(S)`, `trust chamber growth follows the phi ratio`). GitHub Actions runs them on Python 3.10/3.11/3.12/3.x via `.github/workflows/ci.yml`. No linter is configured yet. `tests/test_legacy_imports.py` is the exception to one-file-per-module: it pins that everything under `legacy/` stays importable from the repository root, closing the blind spot that let a flat import sit broken there for three months.
 
 ## Design Principles (Critical for AI Assistants)
 
