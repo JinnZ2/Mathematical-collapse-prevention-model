@@ -20,6 +20,22 @@ Evolution) puts generic-EWS detection at ~67.8%. Roughly a third of real
 transitions show no advance warning at all. Absence of signal is NOT
 evidence of safety, and this module says so in its own output.
 
+CORRECTION 2026-12-21 (lines above kept as written):
+  - The 67.8% is from Dakos et al. 2024, Earth System Dynamics 15:1117-1135
+    (not Nature Ecology & Evolution). Its sentence: "Of all studies, 67.8 %
+    reported a positive performance of all 65 reclassified early warnings".
+    It is a share of published studies reporting positive performance, not a
+    detection rate across real transitions. Studies that found nothing are
+    less likely to be published, so no field miss rate follows from it.
+  - The AMOC window 2025-2095 was revised to 2037-2109 in a correction to
+    Ditlevsen & Ditlevsen 2023. Morr et al. 2026 (arXiv 2604.20341, read
+    2026-12-21) propagate model-structure, fit, fingerprint and data
+    uncertainty and get tipping times spanning millennia (Bayesian 95%
+    range 2055-2512, median 2122). They write that current records and
+    simplified statistical models "do not support a meaningful quantitative
+    prediction of a tipping time". They also show HadISST1 infilling damps
+    early variance, so a rising-variance trend can be partly artificial.
+
 SECOND FAILURE MODE: interdependent networks jump discontinuously
 (Buldyrev et al. 2010, Nature 464:1025) — a first-order transition offers
 no gradient to detect. And rate-induced tipping (Ashwin et al. 2012,
@@ -43,6 +59,10 @@ near-miss: most genuine erosion shows up in one indicator, not both.
 CRITICAL_SLOWING_DOWN is the high-confidence state and is correspondingly
 rare. And ~25% of genuinely eroding systems raise nothing at all, which
 is the same order as the ~32% miss rate reported for real transitions.
+(Correction 2026-12-21: the "~32% miss rate" is 100% minus the 67.8% share of
+published studies reporting positive EWS performance, Dakos et al. 2024, ESD.
+It is not a measured miss rate across real transitions; see the module
+docstring.)
 
 These numbers are reproducible: see tests/test_early_warning.py, which
 pins them.
@@ -96,6 +116,10 @@ SURROGATE_SEED = 0
 # Detection rate of generic EWS in the 2024 meta-analysis. Carried in the
 # output so no consumer can read a quiet result as a clean bill of health.
 GENERIC_EWS_DETECTION_RATE = 0.678
+# Correction 2026-12-21: the source (Dakos et al. 2024, Earth Syst. Dynam.
+# 15:1117) reports 0.678 as the share of published studies with positive EWS
+# performance, not a detection rate. Name kept so existing imports still work.
+SHARE_OF_STUDIES_REPORTING_POSITIVE_EWS = GENERIC_EWS_DETECTION_RATE
 
 
 @dataclass
@@ -478,9 +502,14 @@ def critical_slowing_down(
         )
     elif flag == "NO_SIGNAL":
         warnings.append(
-            "no critical-slowing-down signature detected. Generic early "
-            f"warnings catch roughly {GENERIC_EWS_DETECTION_RATE:.0%} of real "
-            "transitions (Dakos 2024) — absence of signal is not evidence "
+            # 2026-12-21: wording before this date said generic warnings
+            # "catch roughly 68% of real transitions (Dakos 2024)". The 68% is
+            # a share of published studies, not a catch rate (see docstring).
+            "no critical-slowing-down signature detected. In the largest "
+            f"review of generic early warnings, {SHARE_OF_STUDIES_REPORTING_POSITIVE_EWS:.0%} "
+            "of published studies reported them working (Dakos et al. 2024, "
+            "Earth Syst. Dynam.); that is not a detection rate, and failures "
+            "are less often published. Absence of signal is not evidence "
             "of safety, and abrupt first-order transitions in coupled "
             "systems produce no gradient at all."
         )

@@ -552,6 +552,12 @@ false alarm on stationary**, pinned in `tests/test_early_warning.py`.
 - 100 surrogates was chosen as the smallest count reproducing the same
   flags as 200 on one demo series. That is a convenience calibration on a
   single series, not a power analysis.
+- *Correction 2026-12-21 (lines above kept):* the 67.8% is from Dakos et al. 2024,
+  *Earth System Dynamics* 15:1117, and is the share of published studies reporting
+  positive early-warning performance ("Of all studies, 67.8 % reported a positive
+  performance..."), not a detection rate across real transitions. "Roughly a third
+  give no warning" does not follow from it. The point that no signal is not evidence
+  of safety stands.
 
 ## R-2 · Read a dependency graph's declared attributes as its coherence
 

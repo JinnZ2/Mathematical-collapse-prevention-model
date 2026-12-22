@@ -247,6 +247,7 @@ genuinely eroding systems raise a flag and ~8% of stationary ones do.
 **No signal is not evidence of safety** — roughly a third of real
 transitions give no advance warning at all, and abruptly-failing coupled
 systems give none by construction. The module says so in its own output.
+*Correction 2026-12-21 (paragraph above kept):* the cited figure (Dakos et al. 2024, *Earth System Dynamics* 15:1117) is the share of published studies reporting positive early-warning performance, not the share of real transitions caught. See `docs/HEAT_ENSO_UPDATE_2026-12-21.md`.
 
 ## Repository Structure
 
