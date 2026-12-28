@@ -11,7 +11,7 @@
 
 **Truth-Telling Through Systemic Coherence Measurement**
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://opensource.org/licenses/MIT)
+[![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
 [![Python 3.8+](https://img.shields.io/badge/python-3.8+-blue.svg)](https://www.python.org/downloads/)
 
 ## What This Does
@@ -247,6 +247,7 @@ genuinely eroding systems raise a flag and ~8% of stationary ones do.
 **No signal is not evidence of safety** — roughly a third of real
 transitions give no advance warning at all, and abruptly-failing coupled
 systems give none by construction. The module says so in its own output.
+*Correction 2026-12-21 (paragraph above kept):* the cited figure (Dakos et al. 2024, *Earth System Dynamics* 15:1117) is the share of published studies reporting positive early-warning performance, not the share of real transitions caught. See `docs/HEAT_ENSO_UPDATE_2026-12-21.md`.
 
 ## Repository Structure
 
@@ -417,7 +418,7 @@ Adding a measurement means stating its assumptions in its own output.
 
 ## License
 
-MIT — see [LICENSE](LICENSE).
+CC0 1.0 Universal — see [LICENSE](LICENSE).
 
 Note that MIT permits proprietary use. If preventing proprietary capture
 matters more than permissive reuse, that is a licensing decision to
@@ -437,3 +438,10 @@ revisit deliberately rather than a gap to patch.
 
 > "Energy accounting proves WHO is efficient. Geometric morality proves
 > HOW to collaborate. Together: Complete truth-telling."
+
+
+<!-- independent-audit-project-v0.1 -->
+## Independent audit project
+
+Note 2026-12-01: This repository is linked to the [Independent Code Audit, Anchor Resilience and Historical Precedence Protocol v0.1](https://github.com/JinnZ2/JinnZ2/blob/main/AUDIT_PROTOCOL.md) — **PROPOSED**. See the [oldest-first progress list](https://github.com/JinnZ2/JinnZ2/blob/main/audit/REPOSITORY_STATUS.md) and [this repository’s current state](audit/PROJECT_STATUS.json). Publication is not audit completion or independent verification; original artifacts and registered baseline history remain intact.
+<!-- /independent-audit-project-v0.1 -->
