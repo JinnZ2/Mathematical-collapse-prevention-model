@@ -12,7 +12,7 @@
 **Truth-Telling Through Systemic Coherence Measurement**
 
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
-[![Python 3.8+](https://img.shields.io/badge/python-3.8+-blue.svg)](https://www.python.org/downloads/)
+[![Python 3.10+](https://img.shields.io/badge/python-3.10+-blue.svg)](https://www.python.org/downloads/)
 
 ## What This Does
 
@@ -77,7 +77,7 @@ cd Mathematical-collapse-prevention-model
 pip install -e .
 ```
 
-Requires Python 3.8+ and numpy. The measurement modules for early
+Requires Python 3.10+ and numpy. The measurement modules for early
 warning, calibration and forecast auditing are standard library only.
 
 ## Quick Start
